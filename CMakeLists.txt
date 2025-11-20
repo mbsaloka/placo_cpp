@@ -12,7 +12,7 @@ find_package(pinocchio REQUIRED)
 find_package(tachimawari_interfaces REQUIRED)
 
 # INCLUDE PATH UNTUK PLACO
-set(PLACO_INCLUDE_DIR /home/mbsaloka/Ichiro/walk/placo/src)
+set(PLACO_INCLUDE_DIR /home/ichiro/placo/src)
 set(PLACO_LIB /usr/local/lib/liblibplaco.so)
 
 include_directories(

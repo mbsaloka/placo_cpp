@@ -49,25 +49,25 @@ public:
 
         // === PLACO INIT ===
         const double DT = 0.005;
-        const std::string model_filename = "/home/mbsaloka/placo_ws/hiro-urdf/robot.urdf";
+        const std::string model_filename = "/home/ichiro/ichiro-ws/src/placo_cpp/hiro-urdf/robot.urdf";
 
         robot = std::make_unique<placo::humanoid::HumanoidRobot>(model_filename);
         parameters = placo::humanoid::HumanoidParameters();
 
-        parameters.single_support_duration = 0.33;
+        parameters.single_support_duration = 0.35;
         parameters.single_support_timesteps = 10;
-        parameters.double_support_ratio = 0.3;
+        parameters.double_support_ratio = 0.05;
         parameters.startend_double_support_ratio = 1.5;
         parameters.planned_timesteps = 48;
 
-        parameters.walk_com_height = 0.26;
-        parameters.walk_foot_height = 0.04;
-        parameters.walk_trunk_pitch = 0.0;
+        parameters.walk_com_height = 0.265;
+        parameters.walk_foot_height = 0.03;
+        parameters.walk_trunk_pitch = 0.3;
         parameters.walk_foot_rise_ratio = 0.2;
 
-        parameters.foot_length = 0.142;
-        parameters.foot_width = 0.083;
-        parameters.feet_spacing = 0.13;
+        parameters.foot_length = 0.09;
+        parameters.foot_width = 0.07;
+        parameters.feet_spacing = 0.1;
         parameters.zmp_margin = 0.01;
         parameters.foot_zmp_target_x = 0.0;
         parameters.foot_zmp_target_y = 0.0;
@@ -213,20 +213,20 @@ private:
     void publish_joints()
     {
         auto msg = tachimawari_interfaces::msg::SetJoints();
-        msg.control_type = 4;
+        msg.control_type = 1;
 
         // --- Set default joint positions ---
-        const double elbow = -50.0 * M_PI / 180.0;
-        const double shoulder_roll = -80.0 * M_PI / 180.0;
-        const double shoulder_pitch = 20.0 * M_PI / 180.0;
+        const double elbow = 0.0 * M_PI / 180.0;
+        const double shoulder_roll = 30.0 * M_PI / 180.0;
+        const double shoulder_pitch = 0.0 * M_PI / 180.0;
 
         robot->set_joint("left_shoulder_roll", shoulder_roll);
         robot->set_joint("left_shoulder_pitch", shoulder_pitch);
         robot->set_joint("left_elbow", elbow);
 
         robot->set_joint("right_shoulder_roll", -shoulder_roll);
-        robot->set_joint("right_shoulder_pitch", shoulder_pitch);
-        robot->set_joint("right_elbow", elbow);
+        robot->set_joint("right_shoulder_pitch", -shoulder_pitch);
+        robot->set_joint("right_elbow", -elbow);
 
         robot->set_joint("head_pitch", 0.0);
         robot->set_joint("head_yaw", 0.0);
@@ -240,12 +240,33 @@ private:
             double joint_pos = robot->get_joint(joint_name);
             joints[joint_name] = joint_pos;
 
+	    if (
+		joint_name == "left_ankle_pitch" ||
+		joint_name == "right_ankle_pitch" ||
+		joint_name == "left_ankle_roll" ||
+		joint_name == "right_ankle_roll"
+	    ) {
+		joint_pos *= -1;
+	    }
+
+	    if (
+		joint_name == "left_knee" ||
+		joint_name == "left_ankle_pitch" ||
+		joint_name == "left_ankle_roll" ||
+		joint_name == "right_ankle_roll" ||
+		joint_name == "right_hip_roll" ||
+		joint_name == "left_hip_roll" ||
+		joint_name == "left_hip_pitch"
+	    ) {
+		joint_pos *= -1;
+	    }
+
             // Debug (optional)
             // RCLCPP_INFO(this->get_logger(), "Joint %s: %f", joint_name.c_str(), joint_pos);
 
             tachimawari_interfaces::msg::Joint j;
             j.id = joint_id;
-            j.position = joint_pos;
+            j.position = joint_pos * 180.0 / M_PI;
             msg.joints.push_back(j);
         }
 

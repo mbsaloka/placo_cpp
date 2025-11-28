@@ -404,7 +404,7 @@
     <parent link="neck"/>
     <child link="head"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-1.5708" upper="0.392699"/>
+    <limit effort="5.52" velocity="4.398" lower="-1.5708" upper="0.392699"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from torso_kidsize25 to neck -->
@@ -413,7 +413,7 @@
     <parent link="torso_kidsize25"/>
     <child link="neck"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-3.14159" upper="3.14159"/>
+    <limit effort="5.52" velocity="4.398" lower="-3.14159" upper="3.14159"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Link almi2_view_6_7__arm_bracket -->
@@ -532,7 +532,7 @@
     <parent link="right_upperhand"/>
     <child link="right_lowerhand"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-2.35619" upper="2.35619"/>
+    <limit effort="5.52" velocity="4.398" lower="-2.35619" upper="2.35619"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from almi2_view_6_7__arm_bracket to right_upperhand -->
@@ -541,7 +541,7 @@
     <parent link="almi2_view_6_7__arm_bracket"/>
     <child link="right_upperhand"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-0.785398" upper="2.35619"/>
+    <limit effort="5.52" velocity="4.398" lower="-0.785398" upper="2.35619"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from torso_kidsize25 to almi2_view_6_7__arm_bracket -->
@@ -550,7 +550,7 @@
     <parent link="torso_kidsize25"/>
     <child link="almi2_view_6_7__arm_bracket"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-3.14159" upper="3.14159"/>
+    <limit effort="5.52" velocity="4.398" lower="-3.14159" upper="3.14159"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Link almi2_view_6_7__arm_bracket_2 -->
@@ -669,7 +669,7 @@
     <parent link="left_upperhand"/>
     <child link="left_lowerhand"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-2.35619" upper="2.35619"/>
+    <limit effort="5.52" velocity="4.398" lower="-2.35619" upper="2.35619"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from almi2_view_6_7__arm_bracket_2 to left_upperhand -->
@@ -678,7 +678,7 @@
     <parent link="almi2_view_6_7__arm_bracket_2"/>
     <child link="left_upperhand"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-2.35619" upper="0.785398"/>
+    <limit effort="5.52" velocity="4.398" lower="-2.35619" upper="0.785398"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from torso_kidsize25 to almi2_view_6_7__arm_bracket_2 -->
@@ -687,7 +687,7 @@
     <parent link="torso_kidsize25"/>
     <child link="almi2_view_6_7__arm_bracket_2"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-3.14159" upper="3.14159"/>
+    <limit effort="5.52" velocity="4.398" lower="-3.14159" upper="3.14159"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Link stainless_steel_2mm_upper_leg_bracket -->
@@ -1077,7 +1077,7 @@
     <parent link="foot_right_4"/>
     <child link="foot_right_5"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-1.0472" upper="1.0472"/>
+    <limit effort="5.52" velocity="4.398" lower="-1.0472" upper="1.0472"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from foot_right_3 to foot_right_4 -->
@@ -1086,7 +1086,7 @@
     <parent link="foot_right_3"/>
     <child link="foot_right_4"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-1.5708" upper="1.5708"/>
+    <limit effort="5.52" velocity="4.398" lower="-1.5708" upper="1.5708"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from foot_right_2 to foot_right_3 -->
@@ -1095,7 +1095,7 @@
     <parent link="foot_right_2"/>
     <child link="foot_right_3"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="0.0" upper="2.35619"/>
+    <limit effort="5.52" velocity="4.398" lower="0.0" upper="2.35619"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from foot_right_1 to foot_right_2 -->
@@ -1104,7 +1104,7 @@
     <parent link="foot_right_1"/>
     <child link="foot_right_2"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-1.9635" upper="1.1781"/>
+    <limit effort="5.52" velocity="4.398" lower="-1.9635" upper="1.1781"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from stainless_steel_2mm_upper_leg_bracket to foot_right_1 -->
@@ -1113,7 +1113,7 @@
     <parent link="stainless_steel_2mm_upper_leg_bracket"/>
     <child link="foot_right_1"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-0.785398" upper="1.5708"/>
+    <limit effort="5.52" velocity="4.398" lower="-0.785398" upper="1.5708"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from torso_kidsize25 to stainless_steel_2mm_upper_leg_bracket -->
@@ -1122,7 +1122,7 @@
     <parent link="torso_kidsize25"/>
     <child link="stainless_steel_2mm_upper_leg_bracket"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-0.785398" upper="1.5708"/>
+    <limit effort="5.52" velocity="4.398" lower="-0.785398" upper="1.5708"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Link stainless_steel_2mm_upper_leg_bracket_mir -->
@@ -1512,7 +1512,7 @@
     <parent link="foot_left_4"/>
     <child link="foot_left_5"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-1.0472" upper="1.0472"/>
+    <limit effort="5.52" velocity="4.398" lower="-1.0472" upper="1.0472"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from foot_left_3 to foot_left_4 -->
@@ -1521,7 +1521,7 @@
     <parent link="foot_left_3"/>
     <child link="foot_left_4"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-1.5708" upper="1.5708"/>
+    <limit effort="5.52" velocity="4.398" lower="-1.5708" upper="1.5708"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from foot_left_2 to foot_left_3 -->
@@ -1530,7 +1530,7 @@
     <parent link="foot_left_2"/>
     <child link="foot_left_3"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="0.0" upper="2.35619"/>
+    <limit effort="5.52" velocity="4.398" lower="0.0" upper="2.35619"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from foot_left_1 to foot_left_2 -->
@@ -1539,7 +1539,7 @@
     <parent link="foot_left_1"/>
     <child link="foot_left_2"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-1.9635" upper="1.1781"/>
+    <limit effort="5.52" velocity="4.398" lower="-1.9635" upper="1.1781"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from stainless_steel_2mm_upper_leg_bracket_mir to foot_left_1 -->
@@ -1548,7 +1548,7 @@
     <parent link="stainless_steel_2mm_upper_leg_bracket_mir"/>
     <child link="foot_left_1"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-1.5708" upper="0.785398"/>
+    <limit effort="5.52" velocity="4.398" lower="-1.5708" upper="0.785398"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- Joint from torso_kidsize25 to stainless_steel_2mm_upper_leg_bracket_mir -->
@@ -1557,14 +1557,14 @@
     <parent link="torso_kidsize25"/>
     <child link="stainless_steel_2mm_upper_leg_bracket_mir"/>
     <axis xyz="0 0 1"/>
-    <limit effort="6" velocity="6.6" lower="-1.5708" upper="0.785398"/>
+    <limit effort="5.52" velocity="4.398" lower="-1.5708" upper="0.785398"/>
     <joint_properties friction="0.1"/>
   </joint>
   <!-- FRAME: RIGHT FOOT -->
   <link name="right_foot">
     <visual>
-      <geometry><sphere radius="0.01"/></geometry>
-      <material name="grey"><color rgba="0.5 0.5 0.5 1"/></material>
+      <geometry><sphere radius="0.005"/></geometry>
+      <material name="grey"><color rgba="0.0 1.0 0.0 1"/></material>
     </visual>
     <inertial>
       <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -1573,7 +1573,7 @@
     </inertial>
   </link>
   <joint name="right_foot_frame" type="revolute">
-    <origin xyz="0.0 -0.032 0.03" rpy="0 -1.5708 -1.5708"/>
+    <origin xyz="0.0 -0.0315 0.03" rpy="0 -1.5708 -1.5708"/>
     <parent link="foot_right_5"/>
     <child link="right_foot"/>
     <axis xyz="0 0 1"/>
@@ -1582,8 +1582,8 @@
   <!-- FRAME: LEFT FOOT -->
   <link name="left_foot">
     <visual>
-      <geometry><sphere radius="0.01"/></geometry>
-      <material name="grey"><color rgba="0.5 0.5 0.5 1"/></material>
+      <geometry><sphere radius="0.005"/></geometry>
+      <material name="grey"><color rgba="0.0 1.0 0.0 1"/></material>
     </visual>
     <inertial>
       <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -1592,7 +1592,7 @@
     </inertial>
   </link>
   <joint name="left_foot_frame" type="revolute">
-    <origin xyz="0.0 0.032 0.03" rpy="0 -1.5708 1.5708"/>
+    <origin xyz="0.0 0.0315 0.03" rpy="0 -1.5708 1.5708"/>
     <parent link="foot_left_5"/>
     <child link="left_foot"/>
     <axis xyz="0 0 1"/>
@@ -1601,8 +1601,8 @@
   <!-- FRAME: TRUNK -->
   <link name="trunk">
     <visual>
-      <geometry><sphere radius="0.01"/></geometry>
-      <material name="grey"><color rgba="0.5 0.5 0.5 1"/></material>
+      <geometry><sphere radius="0.005"/></geometry>
+      <material name="grey"><color rgba="0.0 1.0 0.0 1"/></material>
     </visual>
     <inertial>
       <origin xyz="0 0 0" rpy="0 0 0"/>
@@ -1611,7 +1611,7 @@
     </inertial>
   </link>
   <joint name="trunk_frame" type="fixed">
-    <origin xyz="0.0 0.0 0.02" rpy="0 0 -1.5708"/>
+    <origin xyz="0.0 -0.008 -0.0115" rpy="0 0 -1.5708"/>
     <parent link="torso_kidsize25"/>
     <child link="trunk"/>
     <axis xyz="0 0 1"/>
